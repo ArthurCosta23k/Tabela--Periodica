@@ -1,0 +1,136 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+}
+
+table {width: 100%;
+    height: 100vh;
+    margin: auto;
+    
+    }
+    
+ table{
+  width: 100%;
+  height: 100vh;
+  margin: auto;
+  border-collapse: collapse;
+}
+
+
+td{
+  width: 5%;
+  height: 8vh;
+  border: none;
+}
+
+
+.border{
+  border: 1px solid #444;
+  text-align: center;
+  border-radius: 4px;
+}
+
+ td{
+    width: 5%;
+    height: 8vh;
+ }
+ 
+h2{
+    font-family: "Open Sans", sans-serif;
+}
+
+.vazio{
+height: 6vh;
+}
+.nao-metais{
+    background-color: #7fda9a;
+}
+.gases-nobres{
+    background-color:#80a1df;
+}
+.metais-alcalinos{
+    background-color: #d3a05e;
+}
+.metais-alcalino-terrosos{
+    background-color: #d3d174;
+}
+.semimetais{
+    background-color: rgb(71, 119, 119);
+}
+.halogenios{
+    background-color: rgb(125, 218, 221);
+}
+.outros-metais{
+    background-color: rgb(228, 146, 228);
+}
+.metais-transicao{
+    background-color:rgb(124, 60, 68);
+}
+.lantanideos{
+    background-color: rgb(96, 141, 156);
+}
+.actinideos{
+    background-color: rgb(101, 69, 131);;
+}
+.legenda{
+    display:flex;
+    flex-wrap:wrap;
+    gap:12px;
+    margin-top:15px;
+    font-size:14px;
+  }
+  
+  .item{
+    display:flex;
+    align-items:center;
+  }
+  
+  .box{
+    width:14px;
+    height:14px;
+    margin-right:6px;
+    border:1px solid #000;
+  }
+  
+  
+
+body{
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+
+.legenda{
+  display:flex;
+  flex-wrap:wrap;
+  justify-content:center;
+  gap:18px;
+  margin-top:25px;
+  padding:10px;
+  font-size:15px;
+}
+
+
+.item{
+  display:flex;
+  align-items:center;
+  padding:4px 8px;
+}
+
+
+.box{
+  width:16px;
+  height:16px;
+  margin-right:8px;
+  border:1px solid #333;
+  border-radius:3px;
+}
+
+  #qNaoMetais{
+   background-color: #1fb24a;
+   height: 15px;
+   width: 15px;
+  }
+  h1 {
+
+    text-align: center;
+  }
